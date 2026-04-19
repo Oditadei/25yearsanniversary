@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>25th Anniversary</title>
+
+<!-- FONTS -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&family=Cinzel:wght@500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+
+/* ===== BACKGROUND ===== */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: url("background.jpeg") no-repeat center center/cover;
+  background-attachment: fixed;
+}
+
+.overlay {
+  background: rgba(255,255,255,0.65);
+}
+
+/* ===== ANIMATION ===== */
+section {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: 1s ease;
+}
+
+section.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===== HERO ===== */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+
+/* ===== TITLE ===== */
+.title {
+  text-align: center;
+}
+
+.title-main {
+  font-family: 'Great Vibes', cursive;
+  font-size: 65px;
+  color: #5e3a87;
+}
+
+.title-sub {
+  font-family: 'Cinzel', serif;
+  font-size: 28px;
+  letter-spacing: 2px;
+}
+
+/* ===== STORY ===== */
+.story {
+  max-width: 900px;
+  margin: auto;
+  padding: 80px 20px;
+  line-height: 2;
+  text-align: center;
+}
+
+
+.story {
+  max-width: 900px;
+  margin: auto;
+  padding: 100px 25px;
+  text-align: center;
+}
+
+.story-title {
+  font-family: 'Cinzel', serif;
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.story-block p {
+  font-size: 17px;
+  line-height: 2;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.story-block h3 {
+  font-family: 'Cinzel', serif;
+  margin-top: 40px;
+  color: #5e3a87;
+}
+
+.verse {
+  font-style: italic;
+  margin-top: 30px;
+  color: #444;
+}
+
+/* ===== GALLERY ===== */
+.gallery-section h2 {
+  text-align: center;
+  font-family: 'Cinzel', serif;
+}
+
+.container {
+  width: 85%;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.container img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: contain;
+  border-radius: 15px;
+}
+
+/* ===== SECTION ===== */
+.section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+/* ===== BUTTON ===== */
+.map-btn, .rsvp a {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 25px;
+  background: #5e3a87;
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+}
+
+/* ===== COUNTDOWN ===== */
+.countdown {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.countdown-boxes {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.countdown-boxes div {
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+/* ===== END SECTION ===== */
+.end-heading {
+  text-align: center;
+  font-family: 'Cinzel', serif;
+  font-size: 30px;
+}
+
+.end-subtext {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.end-grid {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.end-grid img {
+  width: 30%;
+  border-radius: 10px;
+}
+
+.end-thanks {
+  text-align: center;
+  margin-top: 20px;
+  font-family: 'Great Vibes', cursive;
+  font-size: 30px;
+}
+
+
+.image-list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+}
+
+.image-item {
+  width: 80%;
+  text-align: center;
+}
+
+.image-item img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.image-item p {
+  margin-top: 10px;
+  font-family: 'Poppins', sans-serif;
+  color: #555;
+}
+
+
+.big25-text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+  gap: 20px;
+}
+
+.big25-text span {
+  font-size: 420px;
+  font-weight: 900;
+  font-family: 'Cinzel', serif;
+  line-height: 1;
+
+  background-size: cover;
+  background-position: center;
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  background-clip: text;
+  color: transparent;
+
+  letter-spacing: -10px;
+}
+
+.two {
+  background-image: url("img13.jpeg");
+  background-size: cover;
+  background-position: 30% center; /* adjust if needed */
+}
+
+.five {
+  background-image: url("img14.jpeg");
+  background-size: cover;
+  background-position: center top; /* adjust if needed */
+}
+
+.num2, .num5 {
+  width: 300px;
+  height: 450px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 20px;
+}
+
+/* images inside numbers */
+.num2 {
+  background-image: url("img13.jpeg");
+}
+
+.num5 {
+  background-image: url("img14.jpeg");
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+<!-- HERO -->
+<section class="hero">
+
+<div class="big25-text">
+  <span class="two">2</span>
+  <span class="five">5</span>
+</div>
+
+
+</section>
+
+
+<h1 class="title">
+<span class="title-main">Years of Love, God's Goodness, Mercy & Grace</span><br>
+
+</h1>
+
+<div class="countdown">
+<div class="countdown-boxes">
+<div><span id="days"></span>Days</div>
+<div><span id="hours"></span>Hours</div>
+<div><span id="minutes"></span>Minutes</div>
+<div><span id="seconds"></span>Seconds</div>
+</div>
+</div>
+
+</section>
+
+<!-- STORY -->
+<section class="story">
+
+<h2 class="story-title">A LOVE WRITTEN BY GOD – 25 YEARS OF GRACE</h2>
+
+<div class="story-block">
+
+<p>
+It didn’t start with perfection… it started with purpose.
+</p>
+
+<p>
+Before the celebrations, before the children, before the years of memories—there was a quiet beginning. A love that looked simple on the outside, but was already being carefully written by God’s own hand.
+</p>
+
+<p>
+Pst Sogie and Mr. Godwin Ebolo didn’t fully know what the future held… but heaven did. And that was enough.
+</p>
+
+<h3>💍 THE COVENANT THAT CHANGED EVERYTHING</h3>
+
+<p>
+Then came the “YES.” A covenant sealed not just before men, but before God. Through culture and tradition, through vows and promises, two lives became one. Joy filled the air—but so did destiny. Because marriage is not just love—it is assignment.
+</p>
+
+<h3>🌿 THROUGH THE STORMS… GOD STAYED</h3>
+
+<p>
+25 years… not without storms. Disagreements. Silence. Tears. Moments of “I’m tired.”
+But through it all… God never left.
+</p>
+
+<p>
+What could have broken them, built them. This love was never sustained by feelings—it was sustained by GRACE.
+</p>
+
+<h3>🌸 THE BEAUTY OF WHAT GOD BUILT</h3>
+
+<p>
+Time refined them. Two people became two souls aligned in purpose. Peace became their language. God became their center.
+</p>
+
+<h3>👨‍👩‍👧‍👦 A LEGACY OF LOVE</h3>
+
+<p>
+Three beautiful children—proof that love rooted in God multiplies. A home built on prayer, patience, and purpose.
+</p>
+
+<p><b>“GOD DID THIS.”</b></p>
+
+<h3>✨ STILL STANDING… STILL BLESSED</h3>
+
+<p>
+25 years later… still standing. still loving. still choosing each other.
+</p>
+
+<p>
+This is not just a marriage. This is the handwriting of God.
+</p>
+
+<p class="verse">
+“What therefore God has joined together, let no man separate.”
+</p>
+
+</div>
+
+</section>
+
+<!-- GALLERY -->
+<section class="gallery-section">
+<h2>Memories</h2>
+
+<div class="container">
+<img src="img1.jpeg">
+<img src="img2.jpeg">
+<img src="img3.jpeg">
+<img src="img6.jpeg">
+</div>
+</section>
+
+
+<!-- THANKSGIVING SERVICE -->
+<section class="section">
+
+<h2 style="font-family: 'Cinzel', serif;">Thanksgiving Service</h2>
+
+<p>
+Trinity House, Zion Center<br>
+Trinity Avenue, Along Coaster Road<br>
+Victoria Island, Lagos<br><br>
+
+<strong>Time:</strong> 9:00 AM – 12:00 Noon
+</p>
+
+<a class="map-btn" target="_blank"
+href="https://www.google.com/maps/search/?api=1&query=Trinity+House+Zion+Center+Victoria+Island+Lagos">
+📍 View Location
+</a>
+
+</section>
+
+
+<!-- RECEPTION -->
+<section class="section">
+
+<h2 style="font-family: 'Cinzel', serif;">Reception</h2>
+
+<p>
+Waterside Venue, Lekki<br>
+5 Admiralty Road<br><br>
+
+<strong>Time:</strong> 2:00 PM – 11:00 PM
+</p>
+
+<a class="map-btn" target="_blank"
+href="https://www.google.com/maps/search/?api=1&query=Waterside+Venue+Lekki+5+Admiralty+Road+Lagos">
+📍 View Location
+</a>
+
+</section>
+
+<!-- RSVP -->
+<section class="section">
+<h2>RSVP</h2>
+<div class="rsvp">
+<a href="https://partiful.com/e/UvelD6KIz4vmZwtVijPT" target="_blank">RSVP</a>
+</div>
+</section>
+
+
+<!-- FINAL MEMORIES -->
+<section class="end-section">
+
+<h2 class="end-heading">Memories We Cherish</h2>
+
+<p class="end-subtext">A journey of love, grace, and beautiful moments shared with you.</p>
+
+<div class="image-list">
+
+  <div class="image-item">
+    <img src="img4.jpeg">
+    <p>Beautiful beginnings</p>
+  </div>
+
+  <div class="image-item">
+    <img src="img5.jpeg">
+    <p>Family moments</p>
+  </div>
+
+  <div class="image-item">
+    <img src="img10.jpeg">
+    <p>Grace-filled journey</p>
+  </div>
+
+</div>
+
+<div class="end-thanks">Thank you for coming 💜</div>
+
+</section>
+
+</div>
+
+<!-- SCRIPT -->
+<script>
+const sections = document.querySelectorAll("section");
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      entry.target.classList.add("show");
+    }
+  });
+});
+
+sections.forEach(section => observer.observe(section));
+
+const eventDate = new Date("June 25, 2026").getTime();
+
+setInterval(() => {
+  const now = new Date().getTime();
+  const d = eventDate - now;
+
+  document.getElementById("days").innerText = Math.floor(d/(1000*60*60*24));
+  document.getElementById("hours").innerText = Math.floor((d%(1000*60*60*24))/(1000*60*60));
+  document.getElementById("minutes").innerText = Math.floor((d%(1000*60*60))/(1000*60));
+  document.getElementById("seconds").innerText = Math.floor((d%(1000*60))/1000);
+},1000);
+</script>
+
+</body>
+</html>
